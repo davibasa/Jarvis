@@ -1,0 +1,1 @@
+Arrumar parcelamento de cartão financiado, Fazer lógica do consignado, Fazer sistema de segurança, Arrumar multi-tenant, fazer home, arrumar login, nas telas de lista refazer as DTOs para não sobrecarregar as telas e adicionar campo de Obs de devolução do veículo
